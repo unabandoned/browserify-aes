@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.6](https://github.com/unabandoned/browserify-aes/compare/browserify-aes-v1.4.5...browserify-aes-v1.4.6) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#49](https://github.com/unabandoned/browserify-aes/issues/49)) ([2e5c0ba](https://github.com/unabandoned/browserify-aes/commit/2e5c0baeae31c7c78660ffb9e00463dcb74c60fb))
+
 ## [1.4.5](https://github.com/unabandoned/browserify-aes/compare/browserify-aes-v1.4.4...browserify-aes-v1.4.5) (2026-10-09)
 
 
