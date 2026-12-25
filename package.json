@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/browserify-aes",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "files": [
     "index.js",
     "browser.js",
