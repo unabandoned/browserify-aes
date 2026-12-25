@@ -2,7 +2,6 @@
   "name": "@unabandoned/browserify-aes",
   "version": "1.4.5",
   "files": [
-    "CHANGELOG.md",
     "index.js",
     "browser.js",
     "aes.js",
